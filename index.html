@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serapis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+<body data-theme="dark">
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+Serapis
+            </a>
+            <ul class="nav-links">
+                <li><a href="#what" data-i18n="nav_what">Wat</a></li>
+                <li><a href="#video" data-i18n="nav_video">Video</a></li>
+                <li><a href="#target" data-i18n="nav_target">Doelgroep</a></li>
+                <li><a href="#value" data-i18n="nav_value">Waarde</a></li>
+                <li><a href="#positioning" data-i18n="nav_market">Markt</a></li>
+                <li><a href="#channels" data-i18n="nav_channels">Kanalen</a></li>
+            </ul>
+            <div class="nav-controls">
+                <!-- Language Toggle -->
+                <button class="toggle-btn" id="langToggle" aria-label="Switch language">
+                    <span class="toggle-label" id="langLabel">NL</span>
+                </button>
+                <!-- Theme Toggle -->
+                <button class="toggle-btn toggle-theme" id="themeToggle" aria-label="Switch theme">
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#what" data-i18n="nav_what">Wat</a></li>
+            <li><a href="#video" data-i18n="nav_video">Video</a></li>
+            <li><a href="#target" data-i18n="nav_target">Doelgroep</a></li>
+            <li><a href="#value" data-i18n="nav_value">Waarde</a></li>
+            <li><a href="#positioning" data-i18n="nav_market">Markt</a></li>
+            <li><a href="#channels" data-i18n="nav_channels">Kanalen</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title fade-in" data-i18n-html="hero_title">Mentale rust<br>begint klein.</h1>
+            <p class="hero-subtitle fade-in" data-i18n="hero_subtitle">Serapis helpt je elke dag een kleine actie te ondernemen richting een betere mentale staat, zonder dat het extra moeite kost.</p>
+            <a href="#what" class="scroll-indicator fade-in">
+                <span data-i18n="hero_scroll">Ontdek meer</span>
+                <div class="scroll-arrow">&#8595;</div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Product Video -->
+    <section class="section section-video" id="video">
+        <div class="container">
+            <span class="section-label fade-in" data-i18n="video_label">Productvideo</span>
+            <h2 class="section-title fade-in" data-i18n="video_title">Een korte blik op hoe Serapis werkt</h2>
+            <div class="video-layout">
+                <div class="video-placeholder fade-in">
+                    <div class="video-frame">
+                        <iframe
+                            class="product-video"
+                            src="https://www.youtube.com/embed/u6zhJB-0_n0"
+                            title="Serapis productvideo"
+                            width="100%"
+                            height="100%"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What / How / Why -->
+    <section class="section section-what" id="what">
+        <div class="container">
+            <span class="section-label fade-in">What · How · Why</span>
+            <h2 class="section-title fade-in" data-i18n="whw_title">Wat is Serapis?</h2>
+            <div class="whw-grid">
+                <div class="whw-card fade-in" data-delay="0">
+                    <h3>What</h3>
+                    <p data-i18n="whw_what">Serapis is een mobiele app die mensen helpt kleine stappen te zetten richting een betere mentale staat.</p>
+                </div>
+                <div class="whw-card fade-in" data-delay="1">
+                    <h3>How</h3>
+                    <p data-i18n="whw_how">De app biedt dagelijkse mini-opdrachten gecombineerd met gamification zoals beloningen, voortgang en uitdagingen.</p>
+                </div>
+                <div class="whw-card fade-in" data-delay="2">
+                    <h3>Why</h3>
+                    <p data-i18n="whw_why">Omdat mentale gezondheid niet begint met grote veranderingen, maar met kleine, haalbare acties die je elke dag kunt doen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience -->
+    <section class="section section-target" id="target">
+        <div class="container">
+            <span class="section-label fade-in" data-i18n="target_label">Doelgroep</span>
+            <h2 class="section-title fade-in" data-i18n="target_title">Voor jongvolwassenen die vastlopen, maar nog geen hulp zoeken</h2>
+            <div class="target-grid">
+                <div class="target-card target-card--primary fade-in">
+                    <span class="target-kicker" data-i18n="target_primary_label">Primaire doelgroep</span>
+                    <p data-i18n="target_primary_text">Jongvolwassenen van 18 tot 28 jaar in Nederland die mentaal vastlopen in dagelijkse stress, angst of somberheid, maar nog geen actieve hulp zoeken via traditionele zorg.</p>
+                </div>
+                <div class="target-card fade-in">
+                    <span class="target-kicker" data-i18n="target_secondary_label">Secundaire doelgroep</span>
+                    <p data-i18n="target_secondary_text">Jongvolwassenen die al lichte ervaring hebben met zelfontwikkeling, zoals journaling of mindfulness apps, maar afhaken door gebrek aan structuur of personalisatie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="section section-value" id="value">
+        <div class="container">
+            <span class="section-label fade-in" data-i18n="value_label">Waardepropositie</span>
+            <h2 class="section-title fade-in" data-i18n="value_title">Waarom Serapis werkt</h2>
+
+            <div class="value-columns">
+                <!-- Jobs to be done -->
+                <div class="value-block fade-in">
+                    <div class="value-header">
+                        <h3>Jobs to be done</h3>
+                    </div>
+                    <ul class="value-list">
+                        <li data-i18n="jobs_1">Dagelijks kleine acties uitvoeren die bijdragen aan mentale rust</li>
+                        <li data-i18n="jobs_2">Bijhouden of je vooruit gaat en jezelf gemotiveerd houden</li>
+                        <li data-i18n="jobs_3">Een structuur vinden die aansluit bij hoe je je op dat moment voelt</li>
+                    </ul>
+                </div>
+
+                <!-- Pains -->
+                <div class="value-block value-block--pain fade-in">
+                    <div class="value-header">
+                        <h3>Pains</h3>
+                    </div>
+                    <ul class="value-list">
+                        <li data-i18n="pains_1">Bestaande apps vragen te veel tijd, aandacht of discipline</li>
+                        <li data-i18n="pains_2">Meditatie- en sportapps voelen zwaar of onbereikbaar aan op slechte dagen</li>
+                        <li data-i18n="pains_3">Geen gevoel van beloning of voortgang bij kleine inspanningen</li>
+                    </ul>
+                </div>
+
+                <!-- Gains -->
+                <div class="value-block value-block--gain fade-in">
+                    <div class="value-header">
+                        <h3>Gains</h3>
+                    </div>
+                    <ul class="value-list">
+                        <li data-i18n="gains_1">Kleine opdrachten die direct uitvoerbaar zijn, ook op moeilijke dagen</li>
+                        <li data-i18n="gains_2">Zichtbare voortgang en beloningen die motiveren om door te gaan</li>
+                        <li data-i18n="gains_3">Een app die aanvoelt als steun, niet als een extra taak op de lijst</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Positioning -->
+    <section class="section section-positioning" id="positioning">
+        <div class="container">
+            <span class="section-label fade-in" data-i18n="pos_label">Positionering</span>
+            <h2 class="section-title fade-in" data-i18n="pos_title">De markt &amp; onze plek</h2>
+
+            <div class="positioning-content">
+                <div class="market-stats fade-in">
+                    <div class="stat-card">
+                        <span class="stat-value">$1.46B</span>
+                        <span class="stat-label" data-i18n="stat_label_1">Marktwaarde 2023</span>
+                    </div>
+                    <div class="stat-arrow">&#8594;</div>
+                    <div class="stat-card stat-card--highlight">
+                        <span class="stat-value">$6.76B</span>
+                        <span class="stat-label" data-i18n="stat_label_2">Verwacht 2032</span>
+                    </div>
+                </div>
+
+                <div class="positioning-comparison fade-in">
+                    <div class="comp-item comp-item--others">
+                        <h4>Headspace &amp; Calm</h4>
+                        <p data-i18n="comp_others_desc">Meditatie &amp; ademhaling</p>
+                        <p class="comp-detail" data-i18n="comp_others_detail">Deze apps zijn sterk voor mensen die bewust tijd willen maken voor meditatie. Voor jongvolwassenen die al weinig energie hebben, voelt dat vaak als een extra verplichting.</p>
+                        <span class="comp-tag" data-i18n="comp_others_tag">Missen gamification &amp; eenvoud</span>
+                    </div>
+                    <div class="comp-vs">vs</div>
+                    <div class="comp-item comp-item--serapis">
+                        <h4>Serapis</h4>
+                        <p data-i18n="comp_serapis_desc">Micro-opdrachten &amp; gamification</p>
+                        <p class="comp-detail" data-i18n="comp_serapis_detail">Serapis begint niet bij lange sessies, maar bij kleine dagelijkse acties. De app geeft structuur, past beter bij hoe iemand zich voelt en maakt vooruitgang zichtbaar.</p>
+                        <span class="comp-tag comp-tag--highlight" data-i18n="comp_serapis_tag">Laagdrempelig &amp; motiverend</span>
+                    </div>
+                </div>
+
+                <blockquote class="positioning-statement fade-in">
+                    <p data-i18n="pos_statement">"Voor mensen die overweldigd raken door grote stappen, is Serapis de enige mentale welzijnsapp die werkt met laagdrempelige micro-opdrachten en gamification. Zo wordt elke kleine actie een winst."</p>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Channels -->
+    <section class="section section-channels" id="channels">
+        <div class="container">
+            <span class="section-label fade-in" data-i18n="ch_label">Top-2 kanalen</span>
+            <h2 class="section-title fade-in" data-i18n="ch_title">Hoe we de doelgroep bereiken</h2>
+
+            <div class="channels-grid">
+                <div class="channel-card fade-in">
+                    <h3>Instagram / TikTok</h3>
+                    <span class="channel-type">Short-form content</span>
+                    <p data-i18n="ch_social_desc">De doelgroep is mentaal beschikbaar op social media via korte, herkenbare content over stress en dagelijkse struggles. Posts en Reels over "mental health" sluiten direct aan op de omgeving van de gebruiker.</p>
+                </div>
+                <div class="channel-card fade-in">
+                    <h3>Reddit / Online communities</h3>
+                    <span class="channel-type">r/mentalhealth · r/anxiety</span>
+                    <p data-i18n="ch_reddit_desc">Mensen die actief op zoek zijn naar laagdrempelige oplossingen bevinden zich al in deze communities. Authentieke aanwezigheid bereikt de doelgroep op het moment dat ze er mentaal klaar voor zijn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+Serapis
+            </div>
+            <p class="footer-credit">Quinten van der Blom · CMGT</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
